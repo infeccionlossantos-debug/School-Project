@@ -1,0 +1,122 @@
+{
+  "id": "don_aurelio_el_relojero",
+  "order": 50,
+  "enabled": true,
+  "name": "Don Aurelio \"El Relojero\"",
+  "ped": "a_m_m_eastsa_02",
+  "coords": {
+    "x": 1262.99,
+    "y": 326.65,
+    "z": 80.99,
+    "w": 144.34
+  },
+  "cam": {
+    "distance": 1.2,
+    "height": 0.65,
+    "angleOffset": 70
+  },
+  "chicken": {
+    "chickenName": "Péndulo",
+    "tipo": "luz",
+    "level": 20,
+    "hp": 200,
+    "atk": 20,
+    "def": 18,
+    "spd": 20,
+    "abilities": [
+      "picotazo_furioso",
+      "plumaje_duro",
+      "sprint",
+      "grito_de_guerra"
+    ]
+  },
+  "xpReward": 100,
+  "drops": [
+    {
+      "item": "gallimon_inyeccion_vida",
+      "label": "Poción de Vida",
+      "chance": 80,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "gallimon_inyeccion_dano",
+      "label": "Poción de Ataque",
+      "chance": 50,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "gallimon_inyeccion_defensa",
+      "label": "Poción de Defensa",
+      "chance": 50,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "gallimon_inyeccion_velocidad",
+      "label": "Poción de Velocidad",
+      "chance": 50,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "gallimon_pluma",
+      "label": "Pluma de Gallo",
+      "chance": 60,
+      "min": 1,
+      "max": 20
+    }
+  ],
+  "dialogue": [
+    {
+      "npcText": "*mira su reloj roto* Las 3:33. Siempre las 3:33. ¿Sabes qué significa? ... No importa. Tú has venido a pelear. Lo vi en tus ojos antes de que llegaras. Péndulo también lo vio.",
+      "options": [
+        {
+          "text": "...Sí. Estoy listo.",
+          "action": "fight"
+        },
+        {
+          "text": "¿Quién eres tú exactamente?",
+          "nextDialogue": 2
+        },
+        {
+          "text": "Esto me da escalofríos. Me voy.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "¿Quién soy? Un relojero que ya no arregla relojes. Tommy vino aquí nervioso y con ilusión. La Abuela Concha vino con ternura. Sombra con rabia. Lucía con velocidad. Y tú... tú vienes con todo eso junto. Eso es bueno. Lo necesitarás.",
+      "options": [
+        {
+          "text": "¿Conoces a todos los demás retadores?",
+          "nextDialogue": 3
+        },
+        {
+          "text": "Menos charla. Peleemos.",
+          "action": "fight"
+        },
+        {
+          "text": "No estoy listo para esto.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "Los conozco a todos. Los vi crecer. Algunos se rindieron, otros siguen. Péndulo no tiene ningún punto débil... porque lo entrené para no tenerlo. Si quieres ganarme, tendrás que ser mejor que él en TODO. ¿Lo eres?",
+      "options": [
+        {
+          "text": "Solo hay una forma de saberlo.",
+          "action": "fight"
+        },
+        {
+          "text": "Volveré cuando esté seguro.",
+          "action": "close"
+        }
+      ]
+    }
+  ],
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

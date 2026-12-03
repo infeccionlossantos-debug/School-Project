@@ -1,0 +1,13 @@
+{
+  "id": "grito_desquiciado",
+  "label": "Rugido Desquiciado",
+  "icon": "🗯️",
+  "desc": "Gran buff ATK",
+  "type": "buff",
+  "tipo": "sombra",
+  "stat": "atk",
+  "value": 4,
+  "damagePercent": 0.4,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

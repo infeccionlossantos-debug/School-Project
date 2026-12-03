@@ -1,0 +1,13 @@
+{
+  "id": "ataque_protector",
+  "label": "Ataque Protector",
+  "icon": "🛡️",
+  "desc": "Baja DEF rival",
+  "type": "debuff",
+  "tipo": "roca",
+  "stat": "def",
+  "value": 8,
+  "damagePercent": 0.5,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

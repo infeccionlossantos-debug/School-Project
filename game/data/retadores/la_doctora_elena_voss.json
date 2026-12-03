@@ -1,0 +1,116 @@
+{
+  "id": "la_doctora_elena_voss",
+  "order": 110,
+  "enabled": true,
+  "name": "La Doctora Elena Voss",
+  "ped": "s_f_y_scrubs_01",
+  "coords": {
+    "x": 985.76,
+    "y": -2205.29,
+    "z": 36,
+    "w": 84.68
+  },
+  "cam": {
+    "distance": 1.2,
+    "height": 0.65,
+    "angleOffset": 285
+  },
+  "chicken": {
+    "chickenName": "Diagnóstico",
+    "tipo": "luz",
+    "level": 50,
+    "hp": 320,
+    "atk": 28,
+    "def": 32,
+    "spd": 30,
+    "abilities": [
+      "picotazo_furioso",
+      "escudo_plumaje",
+      "sprint",
+      "intimidacion",
+      "esporas_toxicas"
+    ]
+  },
+  "xpReward": 400,
+  "drops": [
+    {
+      "item": "gallimon_inyeccion_vida",
+      "label": "Poción de Vida",
+      "chance": 90,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "gallimon_inyeccion_dano",
+      "label": "Poción de Ataque",
+      "chance": 60,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "gallimon_inyeccion_defensa",
+      "label": "Poción de Defensa",
+      "chance": 60,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "gallimon_inyeccion_velocidad",
+      "label": "Poción de Velocidad",
+      "chance": 60,
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "dialogue": [
+    {
+      "npcText": "*mirándote sin parpadear, con las manos manchadas de desinfectante* Sé quién eres. Sé a quién has vencido. Tommy, Concha, Sombra, Lucía, Aurelio, Búnker, Valentina, Glitch, Remedios, Marco... todos me informan. Probabilidad de victoria contra Diagnóstico: 23.7%. Y soy generosa.",
+      "options": [
+        {
+          "text": "Las estadísticas no pelean. ¡Vamos!",
+          "action": "fight"
+        },
+        {
+          "text": "¿Tú eres la líder de todo esto?",
+          "nextDialogue": 2
+        },
+        {
+          "text": "Ese porcentaje me da miedo. Me voy.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "Yo estaba aquí la noche del brote. En el matadero. Los animales gritaban, los trabajadores corrían, los infectados entraban por el ala norte. Todos huyeron. Yo me quedé. Encontré a Diagnóstico en el corral 7, inmóvil, mirándome mientras el mundo se caía. Lo curé. Organicé a los que quedaron. Levanté estos muros. Cada persona aquí tiene un rol porque yo se lo di.",
+      "options": [
+        {
+          "text": "¿Y cuál es mi rol?",
+          "nextDialogue": 3
+        },
+        {
+          "text": "Impresionante. Pero vine a pelear.",
+          "action": "fight"
+        },
+        {
+          "text": "No estoy listo para enfrentarte.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "*casi sonríe* Tu rol es demostrarme que este lugar puede producir algo más que supervivientes. Necesito guerreros. Tommy tiene corazón pero le falta experiencia. Concha resiste pero no ataca. Sombra ataca pero no resiste. Lucía es rápida pero frágil. Todos tienen grietas. Diagnóstico no. Lo entrené para eso. Si puedes ganarle... significa que has aprendido de todos ellos. Y eso me serviría.",
+      "options": [
+        {
+          "text": "Entonces mira bien, Doctora. ¡A pelear!",
+          "action": "fight"
+        },
+        {
+          "text": "Volveré cuando no tengas nada que explotar.",
+          "action": "close"
+        }
+      ]
+    }
+  ],
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

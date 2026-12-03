@@ -1,0 +1,11 @@
+{
+  "id": "doble_sombra",
+  "label": "Doble Sombra",
+  "icon": "🌑",
+  "desc": "2 golpes",
+  "type": "double",
+  "tipo": "sombra",
+  "damagePercent": 0.7,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

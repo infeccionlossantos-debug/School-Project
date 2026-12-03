@@ -1,0 +1,11 @@
+{
+  "id": "picotazo_luminoso",
+  "label": "Picotazo Luminoso",
+  "icon": "✨",
+  "desc": "+Crit chance",
+  "type": "damage",
+  "tipo": "luz",
+  "critBonus": 0.5,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

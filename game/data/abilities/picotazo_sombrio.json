@@ -1,0 +1,11 @@
+{
+  "id": "picotazo_sombrio",
+  "label": "Picotazo Sombrio",
+  "icon": "☠️",
+  "desc": "+Crit chance",
+  "type": "damage",
+  "tipo": "sombra",
+  "critBonus": 0.5,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

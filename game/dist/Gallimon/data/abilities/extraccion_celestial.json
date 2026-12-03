@@ -1,0 +1,11 @@
+{
+  "id": "extraccion_celestial",
+  "label": "Extraccion Celestial",
+  "icon": "❤️‍🔥",
+  "desc": "Daño leve + roba vida",
+  "type": "drain",
+  "tipo": "luz",
+  "damagePercent": 1,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

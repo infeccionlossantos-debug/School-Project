@@ -1,0 +1,11 @@
+{
+  "id": "absorcion_nuclear",
+  "label": "Absorcion Nuclear",
+  "icon": "☢️",
+  "desc": "Daño leve + roba vida",
+  "type": "drain",
+  "tipo": "fuego",
+  "damagePercent": 0.4,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

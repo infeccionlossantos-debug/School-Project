@@ -1,0 +1,11 @@
+{
+  "id": "picotazo_celestial",
+  "label": "Picotazo Celestial",
+  "icon": "💀",
+  "desc": "x2 ATK mortal",
+  "type": "double",
+  "tipo": "luz",
+  "damagePercent": 1,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

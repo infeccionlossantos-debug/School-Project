@@ -1,0 +1,13 @@
+{
+  "id": "salpicadura",
+  "label": "Salpicadura",
+  "icon": "💦",
+  "desc": "Baja SPD rival",
+  "type": "debuff",
+  "tipo": "agua",
+  "stat": "spd",
+  "value": 5,
+  "damagePercent": 0.3,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

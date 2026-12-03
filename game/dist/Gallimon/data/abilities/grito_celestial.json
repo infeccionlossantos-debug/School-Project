@@ -1,0 +1,12 @@
+{
+  "id": "grito_celestial",
+  "label": "Grito Celestial",
+  "icon": "💢",
+  "desc": "Buff de ATK",
+  "type": "buff",
+  "tipo": "luz",
+  "stat": "atk",
+  "value": 15,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

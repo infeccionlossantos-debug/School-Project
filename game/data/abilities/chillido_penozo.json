@@ -1,0 +1,13 @@
+{
+  "id": "chillido_penozo",
+  "label": "Chillido Penozo",
+  "icon": "🗯️",
+  "desc": "Buff de ATK",
+  "type": "buff",
+  "tipo": "agua",
+  "stat": "atk",
+  "value": 4,
+  "damagePercent": 0,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

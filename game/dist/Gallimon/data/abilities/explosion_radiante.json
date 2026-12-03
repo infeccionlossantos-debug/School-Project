@@ -1,0 +1,13 @@
+{
+  "id": "explosion_radiante",
+  "label": "Explosion Radiante",
+  "icon": "💀",
+  "desc": "Daño + baja DEF",
+  "type": "debuff",
+  "tipo": "luz",
+  "stat": "def",
+  "value": 5,
+  "damagePercent": 1,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

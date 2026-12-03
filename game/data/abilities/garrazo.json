@@ -1,0 +1,11 @@
+{
+  "id": "garrazo",
+  "label": "Garrazo",
+  "icon": "🦅",
+  "desc": "Golpe fuerte",
+  "type": "damage",
+  "tipo": "roca",
+  "critBonus": 0.1,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

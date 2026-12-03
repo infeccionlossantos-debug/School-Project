@@ -1,0 +1,51 @@
+{
+  "id": "gallo_despiadado",
+  "label": "Gallo Despiadado",
+  "description": "",
+  "tipo": "sombra",
+  "rarity": "rare",
+  "weight": 5,
+  "enabled": true,
+  "baseStats": {
+    "hp": [
+      80,
+      90
+    ],
+    "atk": [
+      10,
+      14
+    ],
+    "def": [
+      10,
+      11
+    ],
+    "spd": [
+      8,
+      10
+    ]
+  },
+  "abilityPool": [
+    "picotazo_furioso",
+    "picotazo_asesino",
+    "embestida",
+    "mirada_oscura",
+    "furia_imparable",
+    "intimidacion"
+  ],
+  "visuals": {
+    "fx": [
+      {
+        "dict": "core",
+        "name": "ent_sht_blood",
+        "scale": 0.3,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

@@ -1,0 +1,51 @@
+{
+  "id": "gallo_rabioso",
+  "label": "Gallo Rabioso",
+  "description": "",
+  "tipo": "fuego",
+  "rarity": "uncommon",
+  "weight": 10,
+  "enabled": true,
+  "baseStats": {
+    "hp": [
+      70,
+      95
+    ],
+    "atk": [
+      8,
+      10
+    ],
+    "def": [
+      4,
+      8
+    ],
+    "spd": [
+      6,
+      10
+    ]
+  },
+  "abilityPool": [
+    "contagiar",
+    "furia_imparable",
+    "robo_salvaje",
+    "picotazo_furioso",
+    "intimidacion",
+    "tormenta_de_plumas"
+  ],
+  "visuals": {
+    "fx": [
+      {
+        "dict": "core",
+        "name": "ent_sht_petrol_fire",
+        "scale": 0.3,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

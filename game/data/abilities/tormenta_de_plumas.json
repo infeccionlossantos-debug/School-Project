@@ -1,0 +1,11 @@
+{
+  "id": "tormenta_de_plumas",
+  "label": "Tormenta de Plumas",
+  "icon": "🌪️",
+  "desc": "2 golpes leves",
+  "type": "double",
+  "tipo": "normal",
+  "damagePercent": 0.3,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

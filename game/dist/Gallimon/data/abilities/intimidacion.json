@@ -1,0 +1,13 @@
+{
+  "id": "intimidacion",
+  "label": "Intimidación",
+  "icon": "😡",
+  "desc": "Baja ATK rival",
+  "type": "debuff",
+  "tipo": "sombra",
+  "stat": "atk",
+  "value": 3,
+  "damagePercent": 0.3,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

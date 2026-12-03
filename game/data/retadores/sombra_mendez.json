@@ -1,0 +1,114 @@
+{
+  "id": "sombra_mendez",
+  "order": 30,
+  "enabled": true,
+  "name": "\"Sombra\" Méndez",
+  "ped": "g_m_y_lost_01",
+  "coords": {
+    "x": 1249.89,
+    "y": 305.13,
+    "z": 80.99,
+    "w": 325.9
+  },
+  "cam": {
+    "distance": 1.2,
+    "height": 0.65,
+    "angleOffset": 420
+  },
+  "chicken": {
+    "chickenName": "Navaja",
+    "tipo": "sombra",
+    "level": 12,
+    "hp": 160,
+    "atk": 15,
+    "def": 5,
+    "spd": 15,
+    "abilities": [
+      "picotazo_furioso",
+      "picotazo_doble",
+      "grito_de_guerra"
+    ]
+  },
+  "xpReward": 50,
+  "drops": [
+    {
+      "item": "gallimon_inyeccion_vida",
+      "label": "Poción de Vida",
+      "chance": 70,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "gallimon_inyeccion_defensa",
+      "label": "Poción de Defensa",
+      "chance": 50,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "gallimon_inyeccion_dano",
+      "label": "Poción de Ataque",
+      "chance": 30,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "gallimon_pluma",
+      "label": "Pluma de Gallo",
+      "chance": 60,
+      "min": 1,
+      "max": 8
+    }
+  ],
+  "dialogue": [
+    {
+      "npcText": "*mastica palillo* ... ¿Qué miras? ¿Vienes a pelear o a hacer turismo? Navaja no tiene paciencia. Yo tampoco.",
+      "options": [
+        {
+          "text": "Vengo a pelear. Sin charla.",
+          "action": "fight"
+        },
+        {
+          "text": "¿Por qué le pusiste Navaja?",
+          "nextDialogue": 2
+        },
+        {
+          "text": "Tranquilo, solo pasaba por aquí.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "... Porque corta. Lo encontré medio muerto en un callejón, con un ala rota. Lo curé. Ahora pega más fuerte que cualquier gallo que hayas visto. No necesita defenderse. Cuando Navaja ataca... la pelea ya terminó.",
+      "options": [
+        {
+          "text": "Mi gallo no caerá tan fácil.",
+          "action": "fight"
+        },
+        {
+          "text": "¿Y si el otro gallo aguanta el golpe?",
+          "nextDialogue": 3
+        },
+        {
+          "text": "*Se aleja lentamente*",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "*escupe el palillo* Nadie aguanta. Pero si el tuyo tiene buena defensa... puede que sobreviva al primer golpe. Al segundo no. ¿Vamos a comprobarlo o qué?",
+      "options": [
+        {
+          "text": "Vamos. Mi gallo está blindado.",
+          "action": "fight"
+        },
+        {
+          "text": "Necesito preparar mejor mi defensa.",
+          "action": "close"
+        }
+      ]
+    }
+  ],
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

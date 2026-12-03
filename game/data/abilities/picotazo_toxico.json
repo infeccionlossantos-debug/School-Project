@@ -1,0 +1,11 @@
+{
+  "id": "picotazo_toxico",
+  "label": "Picotazo Toxico",
+  "icon": "☠️",
+  "desc": "Ataque Toxico",
+  "type": "damage",
+  "tipo": "sombra",
+  "critBonus": 0.4,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

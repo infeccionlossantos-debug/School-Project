@@ -1,0 +1,77 @@
+{
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "columns": 14,
+  "displayScale": 2,
+  "transitionSeconds": 0.28,
+  "musicVolume": 0.45,
+  "effectVolume": 0.8,
+  "arena": "campo",
+  "clips": {
+    "idle": { "frames": [0, 1], "seconds": 0.45 },
+    "attack": { "frames": [2, 3, 4], "seconds": 0.1 },
+    "attack2": { "frames": [2, 5, 3, 5], "seconds": 0.09 },
+    "hurt": { "frames": [6], "seconds": 0.2 },
+    "crit": { "frames": [7, 3], "seconds": 0.12 },
+    "heal": { "frames": [8, 0], "seconds": 0.18 },
+    "drain": { "frames": [9, 3], "seconds": 0.12 },
+    "buff": { "frames": [10, 0], "seconds": 0.16 },
+    "debuff": { "frames": [11], "seconds": 0.2 },
+    "faint": { "frames": [12], "seconds": 0.2 },
+    "win": { "frames": [13, 1], "seconds": 0.18 }
+  },
+  "default": {
+    "back": "sprites/default/espalda.png",
+    "front": "sprites/default/frente.png"
+  },
+  "types": {
+    "normal": { "back": "sprites/types/normal_espalda.png", "front": "sprites/types/normal_frente.png" },
+    "agua": { "back": "sprites/types/agua_espalda.png", "front": "sprites/types/agua_frente.png" },
+    "roca": { "back": "sprites/types/roca_espalda.png", "front": "sprites/types/roca_frente.png" },
+    "sombra": { "back": "sprites/types/sombra_espalda.png", "front": "sprites/types/sombra_frente.png" },
+    "fuego": { "back": "sprites/types/fuego_espalda.png", "front": "sprites/types/fuego_frente.png" },
+    "luz": { "back": "sprites/types/luz_espalda.png", "front": "sprites/types/luz_frente.png" }
+  },
+  "species": {
+    "gallo_granja": { "back": "sprites/species/gallo_granja_espalda.png", "front": "sprites/species/gallo_granja_frente.png" },
+    "gallo_mojado": { "back": "sprites/species/gallo_mojado_espalda.png", "front": "sprites/species/gallo_mojado_frente.png" },
+    "gallo_mareado": { "back": "sprites/species/gallo_mareado_espalda.png", "front": "sprites/species/gallo_mareado_frente.png" },
+    "gallo_viejo": { "back": "sprites/species/gallo_viejo_espalda.png", "front": "sprites/species/gallo_viejo_frente.png" },
+    "gallo_salvaje": { "back": "sprites/species/gallo_salvaje_espalda.png", "front": "sprites/species/gallo_salvaje_frente.png" },
+    "gallo_rabioso": { "back": "sprites/species/gallo_rabioso_espalda.png", "front": "sprites/species/gallo_rabioso_frente.png" },
+    "gallo_loco": { "back": "sprites/species/gallo_loco_espalda.png", "front": "sprites/species/gallo_loco_frente.png" },
+    "gallo_fuerte": { "back": "sprites/species/gallo_fuerte_espalda.png", "front": "sprites/species/gallo_fuerte_frente.png" },
+    "gallo_agil": { "back": "sprites/species/gallo_agil_espalda.png", "front": "sprites/species/gallo_agil_frente.png" },
+    "gallo_fungico": { "back": "sprites/species/gallo_fungico_espalda.png", "front": "sprites/species/gallo_fungico_frente.png" },
+    "gallo_siniestro": { "back": "sprites/species/gallo_siniestro_espalda.png", "front": "sprites/species/gallo_siniestro_frente.png" },
+    "gallo_despiadado": { "back": "sprites/species/gallo_despiadado_espalda.png", "front": "sprites/species/gallo_despiadado_frente.png" },
+    "gallo_guardian": { "back": "sprites/species/gallo_guardian_espalda.png", "front": "sprites/species/gallo_guardian_frente.png" },
+    "gallo_radioactivo": { "back": "sprites/species/gallo_radioactivo_espalda.png", "front": "sprites/species/gallo_radioactivo_frente.png" },
+    "gallo_shiny": { "back": "sprites/species/gallo_shiny_espalda.png", "front": "sprites/species/gallo_shiny_frente.png" },
+    "gallo_legendario": { "back": "sprites/species/gallo_legendario_espalda.png", "front": "sprites/species/gallo_legendario_frente.png" }
+  },
+  "arenas": {
+    "campo": {
+      "image": "backgrounds/campo.png",
+      "player": { "x": 300, "y": 500 },
+      "enemy": { "x": 980, "y": 455 },
+      "shadow": true,
+      "platform": true
+    }
+  },
+  "effects": {
+    "hit": "effects/golpe.png",
+    "heal": "effects/cura.png"
+  },
+  "audio": {
+    "menu": "music/menu.wav",
+    "battle": "music/batalla.wav",
+    "select": "sounds/seleccion.wav",
+    "attack": "sounds/ataque.wav",
+    "hurt": "sounds/dano.wav",
+    "crit": "sounds/critico.wav",
+    "heal": "sounds/cura.wav",
+    "win": "sounds/victoria.wav",
+    "lose": "sounds/derrota.wav"
+  }
+}

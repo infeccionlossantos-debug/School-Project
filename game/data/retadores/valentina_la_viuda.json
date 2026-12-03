@@ -1,0 +1,108 @@
+{
+  "id": "valentina_la_viuda",
+  "order": 70,
+  "enabled": true,
+  "name": "Valentina \"La Viuda\"",
+  "ped": "a_f_y_bevhills_02",
+  "coords": {
+    "x": 956.67,
+    "y": -2220.52,
+    "z": 29.59,
+    "w": 267.53
+  },
+  "cam": {
+    "distance": 1.2,
+    "height": 0.65,
+    "angleOffset": 285
+  },
+  "chicken": {
+    "chickenName": "Verdugo",
+    "tipo": "sombra",
+    "level": 28,
+    "hp": 130,
+    "atk": 42,
+    "def": 8,
+    "spd": 18,
+    "abilities": [
+      "picotazo_furioso",
+      "embestida",
+      "grito_de_guerra",
+      "picotazo_doble"
+    ]
+  },
+  "xpReward": 150,
+  "drops": [
+    {
+      "item": "gallimon_inyeccion_vida",
+      "label": "Poción de Vida",
+      "chance": 70,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "gallimon_inyeccion_defensa",
+      "label": "Poción de Defensa",
+      "chance": 55,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "gallimon_inyeccion_dano",
+      "label": "Poción de Ataque",
+      "chance": 40,
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "dialogue": [
+    {
+      "npcText": "*limpiando un vaso con un trapo sucio* Ay, cariño... qué gallito más bonito. Lástima. Mi Verdugo aprendió a pelear viendo cómo eliminábamos infectados en los primeros días. Todavía tiene esos... hábitos. Mi marido lo entrenaba. Bueno... antes de que lo mordieran.",
+      "options": [
+        {
+          "text": "...Sí. Quiero pelear.",
+          "action": "fight"
+        },
+        {
+          "text": "¿Qué le pasó a tu marido?",
+          "nextDialogue": 2
+        },
+        {
+          "text": "No me gusta tu tono. Me voy.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "*deja de limpiar el vaso* Eso no se pregunta aquí, cielo. Digamos que... tuvo un accidente. Con la infección. Y yo tuve que... encargarme. Alguien tenía que hacerlo. La Doctora no estaba. Búnker no estaba. Solo estábamos yo, Verdugo, y lo que quedaba de mi marido.",
+      "options": [
+        {
+          "text": "Mi gallo tiene buena defensa. No caerá.",
+          "action": "fight"
+        },
+        {
+          "text": "¿Y si el rival aguanta el primer golpe?",
+          "nextDialogue": 3
+        },
+        {
+          "text": "Creo que me voy. Lejos.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "*se inclina sobre la barra* Nadie aguanta el primer golpe, corazón. Ni los zombies aguantaban. Verdugo pega como si cada pelea fuera la última. Porque en este mundo... puede que lo sea. ¿Entonces qué? ¿Bailamos con la muerte o te vas a casa?",
+      "options": [
+        {
+          "text": "Bailemos. ¡A pelear!",
+          "action": "fight"
+        },
+        {
+          "text": "Definitivamente necesito más defensa.",
+          "action": "close"
+        }
+      ]
+    }
+  ],
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

@@ -1,0 +1,39 @@
+{
+  "id": "gallo_mareado",
+  "label": "Gallo Mareado",
+  "description": "",
+  "tipo": "sombra",
+  "rarity": "common",
+  "weight": 80,
+  "enabled": true,
+  "baseStats": {
+    "hp": [
+      50,
+      70
+    ],
+    "atk": [
+      8,
+      10
+    ],
+    "def": [
+      8,
+      8
+    ],
+    "spd": [
+      8,
+      12
+    ]
+  },
+  "abilityPool": [
+    "vomitar",
+    "aleteo",
+    "grito",
+    "plumaje_duro",
+    "sprint"
+  ],
+  "visuals": {
+    "fx": []
+  },
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

@@ -1,0 +1,100 @@
+{
+  "id": "tommy_rivas",
+  "order": 10,
+  "enabled": true,
+  "name": "Tommy Rivas",
+  "ped": "a_m_y_vinewood_01",
+  "coords": {
+    "x": 1266.04,
+    "y": 295.94,
+    "z": 80.99,
+    "w": 14.53
+  },
+  "cam": {
+    "distance": 1.2,
+    "height": 0.65,
+    "angleOffset": 325
+  },
+  "chicken": {
+    "chickenName": "Piquito",
+    "tipo": "agua",
+    "level": 5,
+    "hp": 80,
+    "atk": 3,
+    "def": 5,
+    "spd": 12,
+    "abilities": [
+      "picotazo",
+      "aleteo",
+      "grito"
+    ]
+  },
+  "xpReward": 20,
+  "drops": [
+    {
+      "item": "gallimon_inyeccion_vida",
+      "label": "Poción de Vida",
+      "chance": 80,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "gallimon_pluma",
+      "label": "Pluma de Gallo",
+      "chance": 60,
+      "min": 1,
+      "max": 3
+    }
+  ],
+  "dialogue": [
+    {
+      "npcText": "¡¡EH EH EH!! ¿Tú también tienes un gallo?? ¡¡NO ME LO CREO!! Yo encontré a Piquito dentro de una caja de pizza hace tres meses y desde entonces somos INSEPARABLES. ¿¿Quieres pelear??",
+      "options": [
+        {
+          "text": "...Tranquilo hermano. Sí, vamos a pelear.",
+          "action": "fight"
+        },
+        {
+          "text": "¿Lo encontraste... en una pizza?",
+          "nextDialogue": 2
+        },
+        {
+          "text": "Tío, baja la energía. Me voy.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "¡SÍ! Una hawaiana familiar. Abrí la caja y ahí estaba, mirándome con esos ojitos. El cliente no lo quiso. Su pérdida. Piquito es lo MEJOR que me ha pasado. Bueno... ¿y tu gallo qué? ¿Es bueno? ¡¡DA IGUAL, VAMOS!!",
+      "options": [
+        {
+          "text": "Jajaja vale, ¡vamos a ello!",
+          "action": "fight"
+        },
+        {
+          "text": "¿Le das pizza a tu gallo...?",
+          "nextDialogue": 3
+        },
+        {
+          "text": "Necesitas ayuda profesional. Adiós.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "Solo los bordes, ¿vale? No soy un MONSTRUO. Además el veterinario dijo que... bueno, no fui al veterinario. PERO MÍRALO, ¡está sanísimo! ¡Venga, que Piquito se aburre!",
+      "options": [
+        {
+          "text": "Esto va a ser divertido. ¡Pelea!",
+          "action": "fight"
+        },
+        {
+          "text": "Lleva a Piquito al veterinario, anda...",
+          "action": "close"
+        }
+      ]
+    }
+  ],
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

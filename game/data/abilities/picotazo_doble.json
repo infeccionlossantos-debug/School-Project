@@ -1,0 +1,11 @@
+{
+  "id": "picotazo_doble",
+  "label": "Picotazo Doble",
+  "icon": "⚡",
+  "desc": "2 golpes",
+  "type": "double",
+  "tipo": "normal",
+  "damagePercent": 0.6,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

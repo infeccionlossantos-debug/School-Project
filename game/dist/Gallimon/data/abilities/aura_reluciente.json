@@ -1,0 +1,13 @@
+{
+  "id": "aura_reluciente",
+  "label": "Aura Reluciente",
+  "icon": "✨",
+  "desc": "Buff de DEF",
+  "type": "buff",
+  "tipo": "luz",
+  "stat": "def",
+  "value": 3,
+  "damagePercent": 0,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

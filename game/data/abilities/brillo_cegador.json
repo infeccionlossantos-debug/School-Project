@@ -1,0 +1,13 @@
+{
+  "id": "brillo_cegador",
+  "label": "Brillo Cegador",
+  "icon": "🌟",
+  "desc": "Baja SPD rival",
+  "type": "debuff",
+  "tipo": "luz",
+  "stat": "spd",
+  "value": 5,
+  "damagePercent": 0,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

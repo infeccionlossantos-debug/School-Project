@@ -1,0 +1,40 @@
+{
+  "id": "gallo_fuerte",
+  "label": "Gallo Fuerte",
+  "description": "",
+  "tipo": "roca",
+  "rarity": "uncommon",
+  "weight": 10,
+  "enabled": true,
+  "baseStats": {
+    "hp": [
+      80,
+      100
+    ],
+    "atk": [
+      8,
+      12
+    ],
+    "def": [
+      8,
+      11
+    ],
+    "spd": [
+      4,
+      8
+    ]
+  },
+  "abilityPool": [
+    "embestida",
+    "plumaje_duro",
+    "ala_de_acero",
+    "intimidacion",
+    "grito_de_guerra",
+    "furia_imparable"
+  ],
+  "visuals": {
+    "fx": []
+  },
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

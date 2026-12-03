@@ -1,0 +1,1 @@
+{"rarity":"common","label":"Gallo Viejo","description":"","tipo":"roca","updatedAt":1794433383,"enabled":true,"visuals":{"fx":[]},"baseStats":{"def":[8,10],"hp":[40,60],"atk":[4,6],"spd":[2,4]},"createdAt":1792642265,"id":"gallo_viejo","weight":80,"abilityPool":["chillido_penozo","aleteo","picotazo"]}

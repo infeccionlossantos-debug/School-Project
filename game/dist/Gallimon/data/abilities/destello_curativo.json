@@ -1,0 +1,11 @@
+{
+  "id": "destello_curativo",
+  "label": "Destello Curativo",
+  "icon": "✨",
+  "desc": "Roba vida",
+  "type": "drain",
+  "tipo": "luz",
+  "damagePercent": 0.8,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

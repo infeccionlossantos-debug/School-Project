@@ -1,0 +1,13 @@
+{
+  "id": "enredadera_salvaje",
+  "label": "Enredadera Salvaje",
+  "icon": "🌿",
+  "desc": "Buff de DEF",
+  "type": "buff",
+  "tipo": "roca",
+  "stat": "def",
+  "value": 5,
+  "damagePercent": 0,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

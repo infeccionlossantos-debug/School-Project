@@ -1,0 +1,11 @@
+{
+  "id": "robo_salvaje",
+  "label": "Robo Salvaje",
+  "icon": "🧟",
+  "desc": "Daño leve + roba vida",
+  "type": "drain",
+  "tipo": "fuego",
+  "damagePercent": 0.3,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

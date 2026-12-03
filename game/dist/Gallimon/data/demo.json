@@ -1,0 +1,116 @@
+{
+  "player": {
+    "name": "Solsticio",
+    "tipo": "luz",
+    "level": 50,
+    "xp": 0,
+    "hp": 300,
+    "atk": 65,
+    "def": 30,
+    "spd": 40,
+    "abilities": ["picotazo_celestial", "explosion_radiante", "destello_curativo"]
+  },
+  "items": {
+    "gallimon_inyeccion_vida": 3,
+    "gallimon_inyeccion_dano": 1,
+    "gallimon_inyeccion_defensa": 1,
+    "gallimon_inyeccion_velocidad": 1
+  },
+  "trainers": [
+    {
+      "id": "demo_tito",
+      "name": "Tito Ramos",
+      "xpReward": 220,
+      "dialogue": [
+        "Soy Tito Ramos. Pollito y yo acabamos de salir del corral.",
+        "Si me ganas, el camino sigue. Si no, vuelves a intentarlo."
+      ],
+      "chicken": {
+        "name": "Pollito",
+        "tipo": "normal",
+        "level": 10,
+        "hp": 100,
+        "atk": 8,
+        "def": 5,
+        "spd": 8,
+        "abilities": ["picotazo", "aleteo", "grito"]
+      }
+    },
+    {
+      "id": "demo_nila",
+      "name": "Nila Costa",
+      "xpReward": 260,
+      "dialogue": [
+        "El agua de este pozo no perdona, Solsticio.",
+        "Chorro va a probar si tu luz se apaga."
+      ],
+      "chicken": {
+        "name": "Chorro",
+        "tipo": "agua",
+        "level": 13,
+        "hp": 130,
+        "atk": 12,
+        "def": 8,
+        "spd": 12,
+        "abilities": ["vomitar", "salpicadura", "sacudida"]
+      }
+    },
+    {
+      "id": "demo_petra",
+      "name": "Petra Roca",
+      "xpReward": 260,
+      "dialogue": [
+        "Guijarro carga la cantera en las plumas.",
+        "A ver si tu pico deja marca en la roca."
+      ],
+      "chicken": {
+        "name": "Guijarro",
+        "tipo": "roca",
+        "level": 17,
+        "hp": 160,
+        "atk": 16,
+        "def": 10,
+        "spd": 16,
+        "abilities": ["ala_de_acero", "embestida", "plumaje_duro"]
+      }
+    },
+    {
+      "id": "demo_velo",
+      "name": "Velo Umbra",
+      "xpReward": 280,
+      "dialogue": [
+        "Umbra bebe la luz que traes encima.",
+        "Tres cayeron antes que yo. Tú sigues en pie."
+      ],
+      "chicken": {
+        "name": "Umbra",
+        "tipo": "sombra",
+        "level": 21,
+        "hp": 190,
+        "atk": 20,
+        "def": 14,
+        "spd": 20,
+        "abilities": ["picotazo_asesino", "absorcion_oscura", "intimidacion"]
+      }
+    },
+    {
+      "id": "demo_brasa",
+      "name": "Brasa Luna",
+      "xpReward": 300,
+      "dialogue": [
+        "Carbón es el último fuego de este camino.",
+        "Si pasas, la demostración se acaba. Ven."
+      ],
+      "chicken": {
+        "name": "Carbón",
+        "tipo": "fuego",
+        "level": 25,
+        "hp": 220,
+        "atk": 25,
+        "def": 18,
+        "spd": 25,
+        "abilities": ["pico_sanguinario", "contagiar", "furia_imparable"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "defenza_celestial",
+  "label": "Defensa Celestial",
+  "icon": "🏰",
+  "desc": "Buff de DEF",
+  "type": "buff",
+  "tipo": "luz",
+  "stat": "def",
+  "value": 15,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

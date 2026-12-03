@@ -1,0 +1,12 @@
+{
+  "id": "maldicion_celestial_def",
+  "label": "Maldicion Celestial",
+  "icon": "👻",
+  "desc": "Baja DEF rival",
+  "type": "debuff",
+  "tipo": "luz",
+  "stat": "def",
+  "value": 8,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

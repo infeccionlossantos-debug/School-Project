@@ -1,0 +1,13 @@
+{
+  "id": "mutacion_acelerada",
+  "label": "Mutacion Acelerada",
+  "icon": "🧬",
+  "desc": "Buff de SPD",
+  "type": "buff",
+  "tipo": "fuego",
+  "stat": "spd",
+  "value": 5,
+  "damagePercent": 0,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

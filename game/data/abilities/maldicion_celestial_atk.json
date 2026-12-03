@@ -1,0 +1,12 @@
+{
+  "id": "maldicion_celestial_atk",
+  "label": "Maldicion Celestial",
+  "icon": "👻",
+  "desc": "Baja ATK rival",
+  "type": "debuff",
+  "tipo": "luz",
+  "stat": "atk",
+  "value": 10,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ataque_celestial",
+  "label": "Ataque Celestial",
+  "icon": "💀",
+  "desc": "ATK mortal",
+  "type": "damage",
+  "tipo": "luz",
+  "bonusDamage": 15,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

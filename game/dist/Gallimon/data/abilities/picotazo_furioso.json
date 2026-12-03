@@ -1,0 +1,11 @@
+{
+  "id": "picotazo_furioso",
+  "label": "Picotazo Furioso",
+  "icon": "🔥",
+  "desc": "+Crit chance",
+  "type": "damage",
+  "tipo": "normal",
+  "critBonus": 0.3,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

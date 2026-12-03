@@ -1,0 +1,11 @@
+{
+  "id": "golpe_doble_de_luz",
+  "label": "Golpe Doble de Luz",
+  "icon": "🌟",
+  "desc": "2 golpes",
+  "type": "double",
+  "tipo": "luz",
+  "damagePercent": 0.6,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

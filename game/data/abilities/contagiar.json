@@ -1,0 +1,13 @@
+{
+  "id": "contagiar",
+  "label": "Contagiar Rabia",
+  "icon": "🤢",
+  "desc": "Baja DEF rival",
+  "type": "debuff",
+  "tipo": "fuego",
+  "stat": "def",
+  "value": 5,
+  "damagePercent": 1,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

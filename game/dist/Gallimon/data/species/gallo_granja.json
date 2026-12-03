@@ -1,0 +1,39 @@
+{
+  "id": "gallo_granja",
+  "label": "Gallo de Granja",
+  "description": "",
+  "tipo": "roca",
+  "rarity": "common",
+  "weight": 80,
+  "enabled": true,
+  "baseStats": {
+    "hp": [
+      60,
+      90
+    ],
+    "atk": [
+      5,
+      10
+    ],
+    "def": [
+      5,
+      10
+    ],
+    "spd": [
+      5,
+      10
+    ]
+  },
+  "abilityPool": [
+    "picotazo",
+    "aleteo",
+    "grito",
+    "plumaje_duro",
+    "sprint"
+  ],
+  "visuals": {
+    "fx": []
+  },
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

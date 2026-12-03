@@ -1,0 +1,39 @@
+{
+  "id": "gallo_loco",
+  "label": "Gallo Loco",
+  "description": "",
+  "tipo": "sombra",
+  "rarity": "uncommon",
+  "weight": 10,
+  "enabled": true,
+  "baseStats": {
+    "hp": [
+      70,
+      80
+    ],
+    "atk": [
+      8,
+      12
+    ],
+    "def": [
+      6,
+      10
+    ],
+    "spd": [
+      10,
+      14
+    ]
+  },
+  "abilityPool": [
+    "picotazo",
+    "grito_desquiciado",
+    "picotazo_furioso",
+    "intimidacion",
+    "tormenta_de_plumas"
+  ],
+  "visuals": {
+    "fx": []
+  },
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

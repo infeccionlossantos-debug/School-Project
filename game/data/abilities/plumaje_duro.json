@@ -1,0 +1,13 @@
+{
+  "id": "plumaje_duro",
+  "label": "Plumaje Duro",
+  "icon": "🛡️",
+  "desc": "Buff de DEF",
+  "type": "buff",
+  "tipo": "roca",
+  "stat": "def",
+  "value": 3,
+  "damagePercent": 0,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

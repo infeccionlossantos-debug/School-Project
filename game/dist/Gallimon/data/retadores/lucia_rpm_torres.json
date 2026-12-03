@@ -1,0 +1,114 @@
+{
+  "id": "lucia_rpm_torres",
+  "order": 40,
+  "enabled": true,
+  "name": "Lucía \"RPM\" Torres",
+  "ped": "a_f_y_fitness_01",
+  "coords": {
+    "x": 1267.56,
+    "y": 337.54,
+    "z": 80.99,
+    "w": 93.74
+  },
+  "cam": {
+    "distance": 1.2,
+    "height": 0.65,
+    "angleOffset": 190
+  },
+  "chicken": {
+    "chickenName": "Nitro",
+    "tipo": "fuego",
+    "level": 15,
+    "hp": 180,
+    "atk": 13,
+    "def": 5,
+    "spd": 32,
+    "abilities": [
+      "sprint",
+      "picotazo",
+      "aleteo"
+    ]
+  },
+  "xpReward": 65,
+  "drops": [
+    {
+      "item": "gallimon_inyeccion_vida",
+      "label": "Poción de Vida",
+      "chance": 70,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "gallimon_inyeccion_velocidad",
+      "label": "Poción de Velocidad",
+      "chance": 50,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "gallimon_inyeccion_dano",
+      "label": "Poción de Ataque",
+      "chance": 30,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "gallimon_pluma",
+      "label": "Pluma de Gallo",
+      "chance": 60,
+      "min": 1,
+      "max": 15
+    }
+  ],
+  "dialogue": [
+    {
+      "npcText": "*limpiándose grasa de las manos* ¿Ves a ese gallo de ahí? Se llama Nitro. Lo entreno corriendo al lado de mi Kawasaki cada mañana por la playa. 70 km/h. Tu gallo parece que corre a 7. ¿Seguro que quieres hacer esto?",
+      "options": [
+        {
+          "text": "No necesito ser rápido para ganarte.",
+          "action": "fight"
+        },
+        {
+          "text": "¿70 km/h? Eso es imposible...",
+          "nextDialogue": 2
+        },
+        {
+          "text": "Creo que mi gallo necesita más cardio.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "Bueno, vale, quizá exagero un poco. Pero el punto es: en una pelea, el primero en golpear tiene toda la ventaja. Es como en las carreras... la salida lo es todo. Si Nitro te golpea primero, tu gallo ya empieza herido. Y Nitro SIEMPRE golpea primero.",
+      "options": [
+        {
+          "text": "Primera vez para todo. ¡Pelea!",
+          "action": "fight"
+        },
+        {
+          "text": "¿Y si mi gallo resiste ese primer golpe?",
+          "nextDialogue": 3
+        },
+        {
+          "text": "Voy a mejorar la velocidad de mi gallo.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "*sonríe* Entonces tendrás oportunidad. Pero nadie lo ha conseguido todavía. Mira, te doy un consejo gratis porque me caes bien: la velocidad no es solo atacar primero. Es controlar el ritmo. El que controla el ritmo, controla la pelea. ¿Listo?",
+      "options": [
+        {
+          "text": "Gracias por el consejo. ¡Ahora pelea!",
+          "action": "fight"
+        },
+        {
+          "text": "Buen consejo. Lo aplicaré y vuelvo.",
+          "action": "close"
+        }
+      ]
+    }
+  ],
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

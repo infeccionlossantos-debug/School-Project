@@ -1,0 +1,13 @@
+{
+  "id": "sombra_veloz",
+  "label": "Sombra Veloz",
+  "icon": "👤",
+  "desc": "Buff de SPD",
+  "type": "buff",
+  "tipo": "sombra",
+  "stat": "spd",
+  "value": 4,
+  "damagePercent": 0,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

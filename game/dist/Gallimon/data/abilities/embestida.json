@@ -1,0 +1,11 @@
+{
+  "id": "embestida",
+  "label": "Embestida",
+  "icon": "💥",
+  "desc": "Carga potente",
+  "type": "damage",
+  "tipo": "roca",
+  "critBonus": 0.15,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

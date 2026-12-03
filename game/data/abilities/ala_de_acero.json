@@ -1,0 +1,11 @@
+{
+  "id": "ala_de_acero",
+  "label": "Ala de Acero",
+  "icon": "🗡️",
+  "desc": "Golpe cortante",
+  "type": "damage",
+  "tipo": "roca",
+  "critBonus": 0.4,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

@@ -1,0 +1,116 @@
+{
+  "types": {
+    "agua": "Water",
+    "fuego": "Fire",
+    "roca": "Rock",
+    "normal": "Normal",
+    "sombra": "Shadow",
+    "luz": "Light"
+  },
+  "rarities": {
+    "common": "Common",
+    "uncommon": "Uncommon",
+    "rare": "Rare",
+    "epic": "Epic",
+    "legendary": "Legendary"
+  },
+  "items": {
+    "gallimon_inyeccion_vida": { "label": "Health Potion", "desc": "+50 HP" },
+    "gallimon_inyeccion_dano": { "label": "Attack Potion", "desc": "+5 ATK" },
+    "gallimon_inyeccion_defensa": { "label": "Defense Potion", "desc": "+5 DEF" },
+    "gallimon_inyeccion_velocidad": { "label": "Speed Potion", "desc": "+5 SPD" }
+  },
+  "species": {
+    "gallo_agil": "Agile Rooster",
+    "gallo_despiadado": "Ruthless Rooster",
+    "gallo_fuerte": "Strong Rooster",
+    "gallo_fungico": "Fungal Rooster",
+    "gallo_granja": "Farm Rooster",
+    "gallo_guardian": "Guardian Rooster",
+    "gallo_legendario": "Legendary Rooster",
+    "gallo_loco": "Crazy Rooster",
+    "gallo_mareado": "Dizzy Rooster",
+    "gallo_mojado": "Wet Rooster",
+    "gallo_rabioso": "Rabid Rooster",
+    "gallo_radioactivo": "Radioactive Rooster",
+    "gallo_salvaje": "Wild Rooster",
+    "gallo_shiny": "Shiny Rooster",
+    "gallo_siniestro": "Sinister Rooster",
+    "gallo_viejo": "Old Rooster"
+  },
+  "dialogue": {
+    "demo_tito": [
+      "I'm Tito Ramos. Pollito and I just left the coop.",
+      "If you beat me, the road goes on. If not, you can try again."
+    ],
+    "demo_nila": [
+      "The water in this well shows no mercy, Solsticio.",
+      "Chorro is going to see if your light goes out."
+    ],
+    "demo_petra": [
+      "Guijarro carries the quarry in its feathers.",
+      "Let's see if your beak leaves a mark on the rock."
+    ],
+    "demo_velo": [
+      "Umbra drinks the light you carry.",
+      "Three fell before me. You are still standing."
+    ],
+    "demo_brasa": [
+      "Carbón is the last fire on this road.",
+      "If you get past, the demo is over. Come on."
+    ]
+  },
+  "abilities": {
+    "absorcion_nuclear": { "label": "Nuclear Drain", "desc": "Light damage + drain" },
+    "absorcion_oscura": { "label": "Dark Drain", "desc": "Light damage + drain" },
+    "ala_de_acero": { "label": "Steel Wing", "desc": "Cutting strike" },
+    "aleteo": { "label": "Flap", "desc": "Lowers foe SPD" },
+    "ataque_celestial": { "label": "Celestial Attack", "desc": "Deadly ATK" },
+    "ataque_protector": { "label": "Protective Attack", "desc": "Lowers foe DEF" },
+    "aura_reluciente": { "label": "Shining Aura", "desc": "DEF buff" },
+    "brillo_cegador": { "label": "Blinding Gleam", "desc": "Lowers foe SPD" },
+    "campo_radioactivo": { "label": "Radioactive Field", "desc": "DEF buff" },
+    "chillido_penozo": { "label": "Pitiful Screech", "desc": "ATK buff" },
+    "contagiar": { "label": "Spread Rage", "desc": "Lowers foe DEF" },
+    "defenza_celestial": { "label": "Celestial Defense", "desc": "DEF buff" },
+    "destello_curativo": { "label": "Healing Flash", "desc": "Drains life" },
+    "doble_sombra": { "label": "Double Shadow", "desc": "2 hits" },
+    "embestida": { "label": "Charge", "desc": "Powerful rush" },
+    "enredadera_salvaje": { "label": "Wild Vine", "desc": "DEF buff" },
+    "escudo_plumaje": { "label": "Feather Shield", "desc": "DEF buff" },
+    "esporas_toxicas": { "label": "Toxic Spores", "desc": "Light damage + drain" },
+    "explosion_radiante": { "label": "Radiant Burst", "desc": "Damage + lowers DEF" },
+    "extraccion_celestial": { "label": "Celestial Drain", "desc": "Light damage + drain" },
+    "furia_imparable": { "label": "Unstoppable Fury", "desc": "ATK buff" },
+    "garrazo": { "label": "Claw", "desc": "Heavy strike" },
+    "golpe_doble_de_luz": { "label": "Double Light Strike", "desc": "2 hits" },
+    "grito": { "label": "Screech", "desc": "ATK buff" },
+    "grito_celestial": { "label": "Celestial Screech", "desc": "ATK buff" },
+    "grito_desquiciado": { "label": "Frenzied Roar", "desc": "Big ATK buff" },
+    "grito_de_guerra": { "label": "War Cry", "desc": "Big ATK buff" },
+    "intimidacion": { "label": "Intimidation", "desc": "Lowers foe ATK" },
+    "maldicion_celestial_atk": { "label": "Celestial Curse", "desc": "Lowers foe ATK" },
+    "maldicion_celestial_def": { "label": "Celestial Curse", "desc": "Lowers foe DEF" },
+    "maldicion_celestial_spd": { "label": "Celestial Curse", "desc": "Lowers foe SPD" },
+    "mirada_oscura": { "label": "Dark Glare", "desc": "Lowers foe DEF" },
+    "mutacion_acelerada": { "label": "Accelerated Mutation", "desc": "SPD buff" },
+    "picotazo": { "label": "Peck", "desc": "Basic damage" },
+    "picotazo_asesino": { "label": "Killer Peck", "desc": "Damage + lowers DEF" },
+    "picotazo_celestial": { "label": "Celestial Peck", "desc": "x2 deadly ATK" },
+    "picotazo_doble": { "label": "Double Peck", "desc": "2 hits" },
+    "picotazo_furioso": { "label": "Furious Peck", "desc": "+Crit chance" },
+    "picotazo_luminoso": { "label": "Luminous Peck", "desc": "+Crit chance" },
+    "picotazo_sombrio": { "label": "Shadow Peck", "desc": "+Crit chance" },
+    "picotazo_toxico": { "label": "Toxic Peck", "desc": "Toxic attack" },
+    "pico_sanguinario": { "label": "Blood Peck", "desc": "Drains life" },
+    "plumaje_duro": { "label": "Hard Plumage", "desc": "DEF buff" },
+    "robo_salvaje": { "label": "Wild Theft", "desc": "Light damage + drain" },
+    "sacudida": { "label": "Shake", "desc": "SPD buff" },
+    "salpicadura": { "label": "Splash", "desc": "Lowers foe SPD" },
+    "sombra_veloz": { "label": "Swift Shadow", "desc": "SPD buff" },
+    "sprint": { "label": "Sprint", "desc": "SPD buff" },
+    "tormenta_de_plumas": { "label": "Feather Storm", "desc": "2 light hits" },
+    "velocidad_celestial": { "label": "Celestial Speed", "desc": "SPD buff" },
+    "vomitar": { "label": "Vomit", "desc": "Basic damage" }
+  }
+}

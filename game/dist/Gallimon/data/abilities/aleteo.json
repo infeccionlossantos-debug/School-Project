@@ -1,0 +1,13 @@
+{
+  "id": "aleteo",
+  "label": "Aleteo",
+  "icon": "💨",
+  "desc": "Baja SPD rival",
+  "type": "debuff",
+  "tipo": "normal",
+  "stat": "spd",
+  "value": 3,
+  "damagePercent": 0.5,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

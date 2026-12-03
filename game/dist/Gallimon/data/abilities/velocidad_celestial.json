@@ -1,0 +1,12 @@
+{
+  "id": "velocidad_celestial",
+  "label": "Velocidad Celestial",
+  "icon": "🌪️",
+  "desc": "Buff de SPD",
+  "type": "buff",
+  "tipo": "luz",
+  "stat": "spd",
+  "value": 30,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

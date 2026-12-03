@@ -1,0 +1,50 @@
+{
+  "id": "gallo_shiny",
+  "label": "Gallo Shiny",
+  "description": "",
+  "tipo": "luz",
+  "rarity": "epic",
+  "weight": 2,
+  "enabled": true,
+  "baseStats": {
+    "hp": [
+      100,
+      125
+    ],
+    "atk": [
+      10,
+      15
+    ],
+    "def": [
+      8,
+      10
+    ],
+    "spd": [
+      10,
+      14
+    ]
+  },
+  "abilityPool": [
+    "destello_curativo",
+    "golpe_doble_de_luz",
+    "brillo_cegador",
+    "aura_reluciente",
+    "picotazo_luminoso"
+  ],
+  "visuals": {
+    "fx": [
+      {
+        "dict": "scr_rcbarry1",
+        "name": "scr_alien_teleport",
+        "scale": 0.4,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.2
+        }
+      }
+    ]
+  },
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

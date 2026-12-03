@@ -1,0 +1,64 @@
+{
+  "id": "gallo_legendario",
+  "label": "Gallo Legendario",
+  "description": "",
+  "tipo": "luz",
+  "rarity": "legendary",
+  "weight": 1,
+  "enabled": true,
+  "baseStats": {
+    "hp": [
+      100,
+      150
+    ],
+    "atk": [
+      15,
+      24
+    ],
+    "def": [
+      14,
+      18
+    ],
+    "spd": [
+      20,
+      25
+    ]
+  },
+  "abilityPool": [
+    "ataque_celestial",
+    "picotazo_celestial",
+    "extraccion_celestial",
+    "maldicion_celestial_def",
+    "maldicion_celestial_atk",
+    "maldicion_celestial_spd",
+    "defenza_celestial",
+    "grito_celestial",
+    "velocidad_celestial"
+  ],
+  "visuals": {
+    "fx": [
+      {
+        "dict": "scr_indep_fireworks",
+        "name": "scr_indep_firework_shotburst",
+        "scale": 0.3,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.2
+        }
+      },
+      {
+        "dict": "scr_indep_fireworks",
+        "name": "scr_indep_firework_sparkle_spawn",
+        "scale": 0.4,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

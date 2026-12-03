@@ -1,0 +1,13 @@
+{
+  "id": "grito",
+  "label": "Grito",
+  "icon": "📣",
+  "desc": "Buff de ATK",
+  "type": "buff",
+  "tipo": "normal",
+  "stat": "atk",
+  "value": 3,
+  "damagePercent": 0,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

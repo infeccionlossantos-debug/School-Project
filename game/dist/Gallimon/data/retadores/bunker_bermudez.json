@@ -1,0 +1,108 @@
+{
+  "id": "bunker_bermudez",
+  "order": 60,
+  "enabled": true,
+  "name": "\"Búnker\" Bermúdez",
+  "ped": "s_m_y_marine_01",
+  "coords": {
+    "x": 957.9,
+    "y": -2207.29,
+    "z": 29.6,
+    "w": 269.79
+  },
+  "cam": {
+    "distance": 1.2,
+    "height": 0.65,
+    "angleOffset": 285
+  },
+  "chicken": {
+    "chickenName": "Fortaleza",
+    "tipo": "roca",
+    "level": 25,
+    "hp": 380,
+    "atk": 10,
+    "def": 35,
+    "spd": 8,
+    "abilities": [
+      "plumaje_duro",
+      "escudo_plumaje",
+      "picotazo",
+      "grito"
+    ]
+  },
+  "xpReward": 120,
+  "drops": [
+    {
+      "item": "gallimon_inyeccion_vida",
+      "label": "Poción de Vida",
+      "chance": 80,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "gallimon_inyeccion_dano",
+      "label": "Poción de Ataque",
+      "chance": 60,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "gallimon_inyeccion_defensa",
+      "label": "Poción de Defensa",
+      "chance": 40,
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "dialogue": [
+    {
+      "npcText": "*posición firme* Alto ahí, recluta. Estás en la zona del perímetro. Mi gallo Fortaleza lleva 47 días vigilando la puerta este sin que NADA la cruce. Ni zombies, ni ratas, ni el viento. ¿Crees que tu pollo de corral puede romper esa línea?",
+      "options": [
+        {
+          "text": "Señor, sí señor. Vengo a pelear.",
+          "action": "fight"
+        },
+        {
+          "text": "¿47 días guardando una puerta?",
+          "nextDialogue": 2
+        },
+        {
+          "text": "Me retiro, señor.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "La puerta este, recluta. Por donde intentaron entrar tres hordas. La Doctora me ordenó defender ese punto y eso hago. Fortaleza entrena conmigo: 0500 - flexiones de ala. 0600 - endurecimiento de plumaje contra los tablones. 0700 - guardia. Su cuerpo es un búnker con patas. En este mundo, el que aguanta vive.",
+      "options": [
+        {
+          "text": "Tengo más que picotazos. ¡Pelea!",
+          "action": "fight"
+        },
+        {
+          "text": "¿La Doctora te ordenó...?",
+          "nextDialogue": 3
+        },
+        {
+          "text": "Necesito más potencia de fuego. Me retiro.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "*baja la voz* La Doctora organizó todo esto. Sin ella estaríamos muertos. Cada uno tiene su función: Concha cocina, Sombra explora, Lucía repara, yo defiendo. Y Fortaleza... Fortaleza es el muro. *se acerca* Hoy, si quieres probar que tu gallo puede pasar este muro... adelante, recluta.",
+      "options": [
+        {
+          "text": "¡Vamos a pelear!",
+          "action": "fight"
+        },
+        {
+          "text": "Esto es demasiado para mí. Adiós.",
+          "action": "close"
+        }
+      ]
+    }
+  ],
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

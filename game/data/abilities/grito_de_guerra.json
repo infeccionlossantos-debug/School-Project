@@ -1,0 +1,13 @@
+{
+  "id": "grito_de_guerra",
+  "label": "Grito de Guerra",
+  "icon": "🎺",
+  "desc": "Gran buff ATK",
+  "type": "buff",
+  "tipo": "fuego",
+  "stat": "atk",
+  "value": 5,
+  "damagePercent": 0,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

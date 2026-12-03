@@ -1,0 +1,11 @@
+{
+  "id": "esporas_toxicas",
+  "label": "Esporas Toxicas",
+  "icon": "💚",
+  "desc": "Daño leve + roba vida",
+  "type": "drain",
+  "tipo": "sombra",
+  "damagePercent": 0.6,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

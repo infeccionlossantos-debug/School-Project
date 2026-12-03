@@ -1,0 +1,108 @@
+{
+  "id": "raul_glitch_paredes",
+  "order": 80,
+  "enabled": true,
+  "name": "Raúl \"Glitch\" Paredes",
+  "ped": "a_m_y_hipster_01",
+  "coords": {
+    "x": 955.51,
+    "y": -2233.57,
+    "z": 29.59,
+    "w": 266.93
+  },
+  "cam": {
+    "distance": 1.2,
+    "height": 0.65,
+    "angleOffset": 285
+  },
+  "chicken": {
+    "chickenName": "Ping",
+    "tipo": "luz",
+    "level": 32,
+    "hp": 120,
+    "atk": 20,
+    "def": 8,
+    "spd": 45,
+    "abilities": [
+      "sprint",
+      "sombra_veloz",
+      "picotazo_furioso",
+      "aleteo"
+    ]
+  },
+  "xpReward": 180,
+  "drops": [
+    {
+      "item": "gallimon_inyeccion_vida",
+      "label": "Poción de Vida",
+      "chance": 70,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "gallimon_inyeccion_velocidad",
+      "label": "Poción de Velocidad",
+      "chance": 60,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "gallimon_inyeccion_defensa",
+      "label": "Poción de Defensa",
+      "chance": 40,
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "dialogue": [
+    {
+      "npcText": "*mirando una tablet rota* Un segundo... estoy rastreando la horda del sureste, se mueve a 0.3 km/h hacia... da igual. Tu gallo. Lo estoy analizando. DPS decente pero la latencia es... perdona, la VELOCIDAD es baja. Ping corre más rápido que un infectado fresco.",
+      "options": [
+        {
+          "text": "No te entiendo. Pero peleo igual.",
+          "action": "fight"
+        },
+        {
+          "text": "¿Rastreas zombies con una tablet?",
+          "nextDialogue": 2
+        },
+        {
+          "text": "Paso del nerd del apocalipsis.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "¡No es \"solo rastrear\"! Tengo un modelo predictivo con los datos de las alarmas. Patrones de migración, temperatura, fase lunar... la luna afecta a los infectados, ¿sabías? La Doctora me dejó los paneles solares para esto. Y con la misma lógica optimicé a Ping: dieta del pienso viejo del matadero, raciones exactas. Resultado: velocidad pura.",
+      "options": [
+        {
+          "text": "El apocalipsis no es un algoritmo. ¡Pelea!",
+          "action": "fight"
+        },
+        {
+          "text": "¿La luna afecta a los zombies...?",
+          "nextDialogue": 3
+        },
+        {
+          "text": "Necesito optimizar mi build primero.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "*empuja las gafas* Los datos no mienten. Luna llena = +40% actividad zombie. Lo documenté durante 8 meses. Búnker no me cree, pero la Doctora sí. Ella entiende que sobrevivir es cuestión de DATOS, no de instinto. Ping va a ejecutar a tu gallo en O(1). Eso es tiempo constante. Significa rápido.",
+      "options": [
+        {
+          "text": "Vamos a pelear antes de que me dé algo.",
+          "action": "fight"
+        },
+        {
+          "text": "Voy a replantear mi estrategia.",
+          "action": "close"
+        }
+      ]
+    }
+  ],
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

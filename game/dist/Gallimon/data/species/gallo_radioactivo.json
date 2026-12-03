@@ -1,0 +1,61 @@
+{
+  "id": "gallo_radioactivo",
+  "label": "Gallo Radioactivo",
+  "description": "",
+  "tipo": "luz",
+  "rarity": "epic",
+  "weight": 2,
+  "enabled": true,
+  "baseStats": {
+    "hp": [
+      95,
+      115
+    ],
+    "atk": [
+      15,
+      20
+    ],
+    "def": [
+      6,
+      8
+    ],
+    "spd": [
+      10,
+      14
+    ]
+  },
+    "abilityPool": [
+    "picotazo_toxico",
+    "explosion_radiante",
+    "absorcion_nuclear",
+    "mutacion_acelerada",
+    "campo_radioactivo",
+    "mirada_oscura"
+  ],
+  "visuals": {
+    "fx": [
+      {
+        "dict": "core",
+        "name": "ent_sht_electrical_box",
+        "scale": 0.4,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.2
+        }
+      },
+      {
+        "dict": "scr_rcbarry1",
+        "name": "scr_alien_impact",
+        "scale": 0.5,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.1
+        }
+      }
+    ]
+  },
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

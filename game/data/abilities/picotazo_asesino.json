@@ -1,0 +1,13 @@
+{
+  "id": "picotazo_asesino",
+  "label": "Picotazo Asesino",
+  "icon": "💀",
+  "desc": "Daño + baja DEF",
+  "type": "debuff",
+  "tipo": "sombra",
+  "stat": "def",
+  "value": 3,
+  "damagePercent": 1,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

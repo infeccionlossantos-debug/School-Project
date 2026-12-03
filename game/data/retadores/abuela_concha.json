@@ -1,0 +1,107 @@
+{
+  "id": "abuela_concha",
+  "order": 20,
+  "enabled": true,
+  "name": "Abuela Concha",
+  "ped": "A_F_Y_SouCent_01",
+  "coords": {
+    "x": 1236.78,
+    "y": 314.88,
+    "z": 80.99,
+    "w": 294.07
+  },
+  "cam": {
+    "distance": 1.2,
+    "height": 0.65,
+    "angleOffset": 130
+  },
+  "chicken": {
+    "chickenName": "Gordito",
+    "tipo": "roca",
+    "level": 8,
+    "hp": 140,
+    "atk": 5,
+    "def": 10,
+    "spd": 5,
+    "abilities": [
+      "plumaje_duro",
+      "picotazo",
+      "grito"
+    ]
+  },
+  "xpReward": 35,
+  "drops": [
+    {
+      "item": "gallimon_inyeccion_vida",
+      "label": "Poción de Vida",
+      "chance": 70,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "gallimon_inyeccion_dano",
+      "label": "Poción de Ataque",
+      "chance": 50,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "gallimon_pluma",
+      "label": "Pluma de Gallo",
+      "chance": 60,
+      "min": 1,
+      "max": 5
+    }
+  ],
+  "dialogue": [
+    {
+      "npcText": "Ay, mijo... ¿Tú también tienes un gallito? Qué bonito. El mío se llama Gordito. No es rápido ni pega fuerte, pero aguanta TODO. ¿Has comido? Te veo flaco. Bueno, ¿quieres pelear o prefieres un cafecito primero?",
+      "options": [
+        {
+          "text": "Gracias abuela, pero vengo a pelear.",
+          "action": "fight"
+        },
+        {
+          "text": "¿Cómo es que Gordito aguanta tanto?",
+          "nextDialogue": 2
+        },
+        {
+          "text": "Mejor acepto el cafecito y me voy.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "Mira, yo crié gallos 50 años en el campo. Mi difunto esposo decía: \"El que aguanta, gana\". Gordito come arroz con lentejas tres veces al día. Tiene las plumas como una armadura. Si tu gallito no pega DURO, se va a cansar antes que Gordito... y Gordito no se cansa nunca.",
+      "options": [
+        {
+          "text": "Vamos a ver si mi gallo pega suficiente.",
+          "action": "fight"
+        },
+        {
+          "text": "¿Le da arroz con lentejas...?",
+          "nextDialogue": 3
+        },
+        {
+          "text": "Tiene razón abuela. Voy a entrenar más.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "¡Y vitaminas! Le echo un huevo crudo en la mañana también. El veterinario dice que está gordo. Yo digo que está FUERTE. Mira esas patitas... son como columnas. En fin, mijo. ¿Peleamos o qué?",
+      "options": [
+        {
+          "text": "¡Vamos, abuela! Sin piedad.",
+          "action": "fight"
+        },
+        {
+          "text": "Le tengo demasiado respeto. Otro día.",
+          "action": "close"
+        }
+      ]
+    }
+  ],
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

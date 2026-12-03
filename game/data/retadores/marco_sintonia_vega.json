@@ -1,0 +1,115 @@
+{
+  "id": "marco_sintonia_vega",
+  "order": 100,
+  "enabled": true,
+  "name": "Marco \"Sintonía\" Vega",
+  "ped": "a_m_y_hipster_03",
+  "coords": {
+    "x": 962.95,
+    "y": -2246.65,
+    "z": 29.55,
+    "w": 320.75
+  },
+  "cam": {
+    "distance": 1.2,
+    "height": 0.65,
+    "angleOffset": 285
+  },
+  "chicken": {
+    "chickenName": "Tempo",
+    "tipo": "fuego",
+    "level": 40,
+    "hp": 230,
+    "atk": 35,
+    "def": 20,
+    "spd": 22,
+    "abilities": [
+      "picotazo_furioso",
+      "embestida",
+      "grito_de_guerra",
+      "plumaje_duro"
+    ]
+  },
+  "xpReward": 250,
+  "drops": [
+    {
+      "item": "gallimon_inyeccion_vida",
+      "label": "Poción de Vida",
+      "chance": 75,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "gallimon_inyeccion_dano",
+      "label": "Poción de Ataque",
+      "chance": 55,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "gallimon_inyeccion_defensa",
+      "label": "Poción de Defensa",
+      "chance": 45,
+      "min": 1,
+      "max": 1
+    },
+    {
+      "item": "gallimon_inyeccion_velocidad",
+      "label": "Poción de Velocidad",
+      "chance": 45,
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "dialogue": [
+    {
+      "npcText": "*se quita un auricular* ¿Oyes eso? No, claro. Es a 18Hz, solo Tempo lo oye. Lo saco de los altavoces del almacén viejo. Antes ponían música para calmar a los animales antes del sacrificio. Ahora la uso para entrenar. Irónico, ¿no? ¿Quieres entrar en el set?",
+      "options": [
+        {
+          "text": "Dale play. Vamos a pelear.",
+          "action": "fight"
+        },
+        {
+          "text": "¿Entrenas a tu gallo con música del matadero?",
+          "nextDialogue": 2
+        },
+        {
+          "text": "No tengo ritmo. Me voy.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "Bro, la música es lo único que nos queda. La Doctora organiza, Búnker defiende, Sombra explora... yo mantengo a la gente VIVA por dentro. Sin música nos convertimos en zombies sin necesidad de mordedura. Y Tempo... Tempo es la canción perfecta. Sabe cuándo atacar, cuándo defender. Todo es ritmo. Un gallo sin ritmo es solo un pollo en el apocalipsis.",
+      "options": [
+        {
+          "text": "Mi gallo tiene su propio beat. ¡Pelea!",
+          "action": "fight"
+        },
+        {
+          "text": "¿Y cuál es el punto débil de Tempo?",
+          "nextDialogue": 3
+        },
+        {
+          "text": "Voy a hacer una playlist y vuelvo.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "*sonríe y se pone los dos auriculares* ¿Punto débil? Tempo tiene drop, buildup y breakdown. Si no le ganas en ataque, te gana en defensa. Si no en defensa, en velocidad. Es un tema completo. La Doctora dice que es el gallo más equilibrado del campamento despues del suyo. ¿Listo para el encore?",
+      "options": [
+        {
+          "text": "Esto se va a convertir en mi hit favorito. ¡Pelea!",
+          "action": "fight"
+        },
+        {
+          "text": "Necesito mezclar mejor mi build.",
+          "action": "close"
+        }
+      ]
+    }
+  ],
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

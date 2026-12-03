@@ -1,0 +1,108 @@
+{
+  "id": "dona_remedios",
+  "order": 90,
+  "enabled": true,
+  "name": "Doña Remedios",
+  "ped": "a_f_o_genstreet_01",
+  "coords": {
+    "x": 954.36,
+    "y": -2248.49,
+    "z": 29.58,
+    "w": 265.33
+  },
+  "cam": {
+    "distance": 1.2,
+    "height": 0.65,
+    "angleOffset": 285
+  },
+  "chicken": {
+    "chickenName": "Pústula",
+    "tipo": "sombra",
+    "level": 36,
+    "hp": 200,
+    "atk": 12,
+    "def": 22,
+    "spd": 18,
+    "abilities": [
+      "esporas_toxicas",
+      "contagiar",
+      "mirada_oscura",
+      "plumaje_duro"
+    ]
+  },
+  "xpReward": 210,
+  "drops": [
+    {
+      "item": "gallimon_inyeccion_vida",
+      "label": "Poción de Vida",
+      "chance": 80,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "item": "gallimon_inyeccion_dano",
+      "label": "Poción de Ataque",
+      "chance": 50,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "item": "gallimon_inyeccion_velocidad",
+      "label": "Poción de Velocidad",
+      "chance": 40,
+      "min": 1,
+      "max": 1
+    }
+  ],
+  "dialogue": [
+    {
+      "npcText": "*machacando hierbas en un mortero* Raíz de lo que crece en el corral viejo, ortiga del tejado, una pizca de... eso mejor no te lo digo. ¿Vienes por un remedio o por una pelea, mijo? Porque últimamente todo el mundo viene enfermo. La infección está en el aire. En el agua. En todo.",
+      "options": [
+        {
+          "text": "Vengo a pelear, no a curarme.",
+          "action": "fight"
+        },
+        {
+          "text": "¿Por qué su gallo se llama Pústula?",
+          "nextDialogue": 2
+        },
+        {
+          "text": "Algo me dice que no debería estar aquí.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "*guiña el ojo de cristal* Porque todo lo que toca se infecta, mijo. Creció en los corrales del matadero comiendo pienso podrido y las hierbas que crecen entre la sangre seca. La Doctora dice que es \"resistencia adaptativa\". Yo digo que es brujeria. Sus esporas debilitan todo. Lento. Seguro. Como la infección misma.",
+      "options": [
+        {
+          "text": "Mi gallo acabará rápido. No habrá tiempo.",
+          "action": "fight"
+        },
+        {
+          "text": "¿Y hay cura para eso?",
+          "nextDialogue": 3
+        },
+        {
+          "text": "Me estoy sintiendo mal solo de escucharte.",
+          "action": "close"
+        }
+      ]
+    },
+    {
+      "npcText": "*sonríe con pocos dientes* ¿Cura? Mijo, en este mundo ya no hay cura para nada. Solo hay tiempo. Si tu gallo gana rápido, bien. Si tarda... Pústula lo va drenando poquito a poco. Igualito que la infección. Igualito que este mundo. Lento... pero seguro.",
+      "options": [
+        {
+          "text": "Entonces no perderé el tiempo. ¡Pelea!",
+          "action": "fight"
+        },
+        {
+          "text": "Voy a buscar otra forma de ganar.",
+          "action": "close"
+        }
+      ]
+    }
+  ],
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

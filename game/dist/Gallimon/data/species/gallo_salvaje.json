@@ -1,0 +1,40 @@
+{
+  "id": "gallo_salvaje",
+  "label": "Gallo Salvaje",
+  "description": "",
+  "tipo": "roca",
+  "rarity": "common",
+  "weight": 80,
+  "enabled": true,
+  "baseStats": {
+    "hp": [
+      70,
+      90
+    ],
+    "atk": [
+      8,
+      12
+    ],
+    "def": [
+      4,
+      8
+    ],
+    "spd": [
+      8,
+      12
+    ]
+  },
+  "abilityPool": [
+    "picotazo",
+    "picotazo_doble",
+    "aleteo",
+    "grito_de_guerra",
+    "plumaje_duro",
+    "sprint"
+  ],
+  "visuals": {
+    "fx": []
+  },
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

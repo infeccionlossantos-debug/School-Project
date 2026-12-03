@@ -1,0 +1,10 @@
+{
+  "id": "vomitar",
+  "label": "Vomitar",
+  "icon": "💦",
+  "desc": "Daño básico",
+  "type": "damage",
+  "tipo": "agua",
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

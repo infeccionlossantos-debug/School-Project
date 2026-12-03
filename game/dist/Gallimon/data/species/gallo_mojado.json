@@ -1,0 +1,50 @@
+{
+  "id": "gallo_mojado",
+  "label": "Gallo Mojado",
+  "description": "",
+  "tipo": "agua",
+  "rarity": "common",
+  "weight": 80,
+  "enabled": true,
+  "baseStats": {
+    "hp": [
+      60,
+      100
+    ],
+    "atk": [
+      7,
+      12
+    ],
+    "def": [
+      5,
+      8
+    ],
+    "spd": [
+      4,
+      6
+    ]
+  },
+  "abilityPool": [
+    "vomitar",
+    "salpicadura",
+    "chillido_penozo",
+    "plumaje_duro",
+    "sacudida"
+  ],
+  "visuals": {
+    "fx": [
+      {
+        "dict": "core",
+        "name": "ent_sht_water",
+        "scale": 0.3,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    ]
+  },
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

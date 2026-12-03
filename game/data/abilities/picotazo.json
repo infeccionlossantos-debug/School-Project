@@ -1,0 +1,10 @@
+{
+  "id": "picotazo",
+  "label": "Picotazo",
+  "icon": "🐦",
+  "desc": "Daño básico",
+  "type": "damage",
+  "tipo": "normal",
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

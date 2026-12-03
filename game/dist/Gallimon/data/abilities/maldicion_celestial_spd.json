@@ -1,0 +1,12 @@
+{
+  "id": "maldicion_celestial_spd",
+  "label": "Maldicion Celestial",
+  "icon": "👻",
+  "desc": "Baja SPD rival",
+  "type": "debuff",
+  "tipo": "luz",
+  "stat": "spd",
+  "value": 10,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

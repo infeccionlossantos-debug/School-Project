@@ -1,0 +1,13 @@
+{
+  "id": "mirada_oscura",
+  "label": "Mirada Oscura",
+  "icon": "👁️",
+  "desc": "Baja DEF rival",
+  "type": "debuff",
+  "tipo": "sombra",
+  "stat": "def",
+  "value": 4,
+  "damagePercent": 0.3,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

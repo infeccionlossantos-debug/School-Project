@@ -1,0 +1,13 @@
+{
+  "id": "sprint",
+  "label": "Sprint",
+  "icon": "🏃",
+  "desc": "Buff de SPD",
+  "type": "buff",
+  "tipo": "normal",
+  "stat": "spd",
+  "value": 3,
+  "damagePercent": 0,
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}

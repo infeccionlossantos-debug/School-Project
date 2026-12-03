@@ -1,0 +1,61 @@
+{
+  "id": "gallo_guardian",
+  "label": "Gallo Guardián",
+  "description": "",
+  "tipo": "fuego",
+  "rarity": "epic",
+  "weight": 2,
+  "enabled": true,
+  "baseStats": {
+    "hp": [
+      85,
+      110
+    ],
+    "atk": [
+      12,
+      16
+    ],
+    "def": [
+      10,
+      17
+    ],
+    "spd": [
+      10,
+      10
+    ]
+  },
+  "abilityPool": [
+    "picotazo",
+    "ala_de_acero",
+    "ataque_protector",
+    "grito_de_guerra",
+    "plumaje_duro",
+    "escudo_plumaje"
+  ],
+  "visuals": {
+    "fx": [
+      {
+        "dict": "core",
+        "name": "ent_sht_flame",
+        "scale": 0.4,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": -0.2
+        }
+      },
+      {
+        "dict": "core",
+        "name": "fire_wrecked_car",
+        "scale": 0.5,
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 0.1
+        }
+      }
+    ]
+  },
+  "createdAt": 1792642265,
+  "updatedAt": 1792642265
+}
